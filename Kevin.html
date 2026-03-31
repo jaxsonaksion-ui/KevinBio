@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kevin Garcia Bio</title>
+  <style>
+    /* ===== Body & Background ===== */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff7a00, #ffb347);
+      background-size: 400% 400%;
+      animation: gradientShift 10s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ===== Card ===== */
+    .card {
+      background: rgba(255,255,255,0.95);
+      padding: 40px;
+      border-radius: 25px;
+      text-align: center;
+      width: 350px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 50px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      color: gray;
+      margin-bottom: 20px;
+      font-size: 16px;
+    }
+
+    h2 {
+      color: #ff7a00;
+      margin-top: 20px;
+      font-size: 18px;
+    }
+
+    p {
+      margin: 5px 0;
+    }
+
+    /* ===== Animated Badge ===== */
+    .badge {
+      margin-top: 20px;
+      padding: 10px 15px;
+      border-radius: 12px;
+      background: black;
+      color: white;
+      font-weight: bold;
+      display: inline-block;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    /* ===== Emojis fun ===== */
+    .emoji { margin-left: 5px; }
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🔥 Kevin Raphael A. Garcia 🔥</h1>
+    <p class="subtitle">BSIT Student | 1st Year College</p>
+
+    <h2>🎓 Education</h2>
+    <p>AMA University</p>
+
+    <h2>🧠 Skills</h2>
+    <p>Unknown 🤔</p>
+
+    <h2>🎮 Hobbies</h2>
+    <p>Gaming 🎮 & Sleeping 😴</p>
+
+    <h2>⚡ Qualities</h2>
+    <p>Master Procrastinator 😎</p>
+
+    <div class="badge">LEVEL 1 HUMAN</div>
+  </div>
+</body>
+</html>
